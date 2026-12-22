@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mapas da fazenda</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<form id="entrada">
+  <h1>Mapas da fazenda</h1>
+  <label for="senha">Senha</label>
+  <input id="senha" type="password" autocomplete="current-password" required>
+  <button type="submit">Entrar</button>
+  <p id="aviso" role="alert"></p>
+</form>
+<div id="painel" hidden>
+  <header>
+    <strong id="fazenda"></strong>
+    <label>Talhão <select id="talhao"></select></label>
+    <div id="quantos" role="group" aria-label="Quantos mapas">
+      <span>Comparar</span>
+      <button data-n="1">1</button><button data-n="2">2</button><button data-n="4">4</button><button data-n="6">6</button>
+    </div>
+    <div>
+      <button id="menos" aria-label="Afastar">−</button>
+      <button id="mais" aria-label="Aproximar">+</button>
+      <button id="tudo">Ver tudo</button>
+    </div>
+  </header>
+  <main id="grade"></main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
